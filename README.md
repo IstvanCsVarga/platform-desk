@@ -208,9 +208,6 @@ So far, from the runs on 4 November:
   - `make agents-clone`;
   - [BUILDLOG.md](BUILDLOG.md).
 
-Built with Claude Code, with most prompts dictated in Wispr Flow. Codex is one of the
-agents.
-
 ## Layout
 
 ```
